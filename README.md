@@ -239,7 +239,7 @@ We learned that APIs like Google Books/Open Library have limitations, ISBNs were
 - Optimize performance with cached embeddings.  
 - Implement true multilingual support.
 
-## Streamlit:
+## App Streamlit:
 - https://readmeup.streamlit.app/
 
 ## Contact:
