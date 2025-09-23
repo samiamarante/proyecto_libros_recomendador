@@ -240,7 +240,7 @@ We learned that APIs like Google Books/Open Library have limitations, ISBNs were
 - Implement true multilingual support.
 
 ## App Streamlit:
-- https://readmeup.streamlit.app/
+- https://readmeup-app.streamlit.app/
 
 ## Contact:
 
